@@ -3,6 +3,133 @@
 // prepending each new article so the newest sits first. Seeded empty.
 export const GENERATED_POSTS = [
   {
+    "slug": "how-to-run-a-project-deep-dive-interview",
+    "title": "How to run a project deep-dive interview",
+    "category": "interviewing",
+    "excerpt": "Pick one real project a candidate worked on and go deep. Here's how to run the interview that tells you more than a dozen hypotheticals.",
+    "author": {
+      "name": "Aster",
+      "role": "Content Studio"
+    },
+    "date": "2026-11-16",
+    "readMins": 5,
+    "tags": [
+      "interviewing",
+      "structured-interviews",
+      "work-samples",
+      "hiring-managers"
+    ],
+    "body": [
+      {
+        "p": "Most interviews skim. You ask about five projects, get the polished version of each, and leave with a highlight reel but no real sense of how the person works. A project deep-dive does the opposite. You pick one piece of real work the candidate owned, and you spend 45 minutes understanding it in detail: what they decided, what they got wrong, what they'd do differently now."
+      },
+      {
+        "p": "It is one of the highest-signal interviews you can run, because real work is hard to fake under follow-up questions. Anyone can recite the STAR framework. Very few people can keep a consistent, specific story going when you ask \"why\" four times in a row about a decision they actually made."
+      },
+      {
+        "h": "Why one project beats a tour of five"
+      },
+      {
+        "p": "When you cover a lot of ground, the candidate controls the narrative. They steer you to the parts that make them look good and gloss the rest. Depth takes that control away, gently. Once you're three layers into a single decision, the rehearsed answers run out and you start hearing how the person actually thinks."
+      },
+      {
+        "p": "A deep-dive gives you signal on things a resume never will:"
+      },
+      {
+        "ul": [
+          "**Judgment under constraints:** what they traded off, and why, when they couldn't have everything.",
+          "**Ownership vs. attendance:** whether they drove the work or stood near it while someone else did.",
+          "**Honesty about mistakes:** whether they can name a real error without spinning it into a humblebrag.",
+          "**Collaboration:** how they handled disagreement, dependencies, and people who didn't report to them."
+        ]
+      },
+      {
+        "h": "Pick the right project to dig into"
+      },
+      {
+        "p": "Let the candidate choose, within limits. Ask them ahead of time, or in the first two minutes, to pick a project from the last year or two that they were central to and are proud of. You want something they owned a meaningful slice of, recent enough to remember clearly, and complex enough to have real decisions in it."
+      },
+      {
+        "p": "Steer away from two traps. First, projects where they were a bystander (\"the team shipped X\") give you nothing to probe. Second, projects so old the details have blurred let them fill gaps with whatever sounds good. If their first pick fails either test, ask for another."
+      },
+      {
+        "h": "The shape of the conversation"
+      },
+      {
+        "p": "Spend the first five minutes getting the lay of the land, then go deep. A rough arc that works:"
+      },
+      {
+        "ul": [
+          "**Set the scene (5 min):** What was the project? Why did it matter? What was your specific role? Who else was involved?",
+          "**Walk the decisions (20 min):** Pick two or three real forks in the road and slow down on each. What were the options? What did you choose? What did you not know at the time?",
+          "**Find the friction (10 min):** What went wrong? Where did you disagree with someone? What was the hardest part, and how did you handle it?",
+          "**Look back (5 min):** Knowing what you know now, what would you do differently? What did this change about how you work?"
+        ]
+      },
+      {
+        "p": "Don't rush to fit all of it. If one decision turns out to be rich, stay there. The goal is depth, not coverage."
+      },
+      {
+        "h": "The follow-ups that earn their keep"
+      },
+      {
+        "p": "The quality of a deep-dive lives entirely in your follow-up questions. Surface questions get surface answers. These dig:"
+      },
+      {
+        "ul": [
+          "\"What were the other options you considered, and why did you rule them out?\"",
+          "\"What did you not know when you made that call?\"",
+          "\"Who disagreed with you, and what was their argument?\"",
+          "\"If I asked your teammate about this, what would they say your contribution was?\"",
+          "\"What's the part of this you're least proud of?\"",
+          "\"What would you do differently if you started over tomorrow?\""
+        ]
+      },
+      {
+        "p": "Notice that several of these invite a weakness. That's deliberate. A strong candidate welcomes the chance to show they can think critically about their own work. Someone who deflects every one of these, who has no mistakes, no trade-offs, and no disagreements, is telling you something too."
+      },
+      {
+        "quote": "Anyone can recite a framework. Few people can keep a specific story consistent when you ask why four times in a row."
+      },
+      {
+        "h": "Listen for the difference between \"I\" and \"we\""
+      },
+      {
+        "p": "Pronouns are a quiet tell. \"We decided\" and \"the team built\" are fine for context, but when you ask about a specific decision and keep hearing \"we,\" press gently: \"What was your part in that call?\" You're not trying to catch anyone out. You're trying to separate the work they drove from the work they were present for. Both matter, but you're hiring one person, not the team they used to sit with."
+      },
+      {
+        "note": "The point of a deep-dive isn't to trip the candidate up. It's to go deep enough that real experience and rehearsed answers start to look different. Stay curious, not combative.",
+        "label": "Worth remembering"
+      },
+      {
+        "h": "Score it against the same things every time"
+      },
+      {
+        "p": "A deep-dive is open-ended, which makes it easy to walk away with a vague \"I liked them.\" Pin it to a scorecard so the signal survives the debrief. Rate a few specific dimensions, with a one-line reason and a quote for each:"
+      },
+      {
+        "ul": [
+          "**Depth of ownership:** did they drive real decisions, or narrate someone else's?",
+          "**Quality of judgment:** were the trade-offs sound given what they knew at the time?",
+          "**Self-awareness:** could they name real mistakes and lessons without spin?",
+          "**Communication:** could they explain complex work clearly to someone outside it?"
+        ]
+      },
+      {
+        "p": "Writing the reason matters more than the number. \"4, strong\" tells your panel nothing. \"4: walked through why they chose a slower rollout over a fast one, named the risk they missed, said they'd test the migration earlier next time\" is something the debrief can actually use."
+      },
+      {
+        "h": "Where this fits in the loop"
+      },
+      {
+        "p": "A deep-dive pairs well with a skills exercise, not instead of it. The exercise shows you what someone can do in front of you right now. The deep-dive shows you how they operated over months on something real, with stakes and other people involved. Together they cover both the live and the lived. Make sure your loop isn't running two deep-dives back to back with different interviewers asking the same project questions. Assign the territory in advance so each stage earns its place."
+      },
+      {
+        "p": "One last thing: tell the candidate what to expect. \"We'll spend most of this hour on one project you pick, going fairly deep\" lets them come prepared and keeps the conversation from feeling like an ambush. The best candidates will be glad for the chance. The ones who wanted to coast through five surface stories will find this interview harder, which is exactly the point."
+      }
+    ]
+  },
+  {
     "slug": "how-to-keep-a-signed-candidate-from-ghosting-before-day-one",
     "title": "How to keep a signed candidate from ghosting before day one",
     "category": "recruiting-ops",
