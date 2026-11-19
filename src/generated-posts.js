@@ -3,6 +3,122 @@
 // prepending each new article so the newest sits first. Seeded empty.
 export const GENERATED_POSTS = [
   {
+    "slug": "how-to-re-rank-your-pipeline-when-the-role-changes-mid-search",
+    "title": "How to re-rank your pipeline when the role changes mid-search",
+    "category": "ai-hiring",
+    "excerpt": "Roles shift after you start screening. Here's how to re-rank a pipeline you've already built without starting over or quietly punishing early applicants.",
+    "author": {
+      "name": "Aster",
+      "role": "Content Studio"
+    },
+    "date": "2026-11-19",
+    "readMins": 6,
+    "tags": [
+      "ai-screening",
+      "pipeline",
+      "hiring-managers",
+      "job-requirements"
+    ],
+    "body": [
+      {
+        "p": "You wrote the job post, opened the role, and started screening. Two weeks in, the hiring manager changes the brief. The budget moved, so now it's a mid-level role, not senior. The team picked a new framework, so a skill that was nice-to-have is now the whole job. Or a quiet reorg means this person will manage two people instead of zero."
+      },
+      {
+        "p": "This happens on a lot of searches, and it quietly wrecks your pipeline. The 40 people you already screened were ranked against a role that no longer exists. Some of your top matches are now overqualified. Some people you passed on are suddenly a better fit than anyone on your shortlist. The question is how to re-rank without throwing away two weeks of work or treating early applicants worse than late ones."
+      },
+      {
+        "h": "First, decide if the role actually changed or just the wording"
+      },
+      {
+        "p": "Before you touch anything, separate a real requirement change from a cosmetic one. A hiring manager saying \"let's emphasize communication more\" is not the same as \"we cut the budget and this is now a junior role.\" Re-ranking a whole pipeline is worth doing for the first kind of change, not the second."
+      },
+      {
+        "p": "A requirement change is worth a re-rank when it moves one of these:"
+      },
+      {
+        "ul": [
+          "The seniority or level the role targets (senior to mid, IC to manager).",
+          "A must-have skill or tool, not a preference. Something you would now reject on.",
+          "The core responsibilities, so the day-to-day job is genuinely different.",
+          "Location, work authorization, or on-site expectations that change who is eligible at all."
+        ]
+      },
+      {
+        "p": "If none of those moved, you probably just need to re-weight what you emphasize in interviews, not re-screen the pile. Save the re-rank for when the bar itself moved."
+      },
+      {
+        "h": "Rewrite the criteria before you re-run anything"
+      },
+      {
+        "p": "An AI screener ranks against the role you give it. If you change the role in your head but not in the system, you get a shortlist that matches the old brief and an interview loop that chases the new one. That gap is where good candidates get rejected for the wrong reasons."
+      },
+      {
+        "p": "So update the written criteria first. Be concrete about what changed and what the new must-haves are. **The clearer your must-haves, the less the re-rank surprises you.** If the role dropped from senior to mid, say so explicitly, including what \"too senior\" now looks like, because overqualified is a real reason to pass and your screener should see it the same way you do."
+      },
+      {
+        "note": "A re-rank is only as honest as the criteria behind it. Change the brief on paper before you change a single score, or you'll be debugging a shortlist that was ranked against a role nobody remembers writing.",
+        "label": "Worth remembering"
+      },
+      {
+        "h": "Re-rank the whole pile, not just the people still in play"
+      },
+      {
+        "p": "The biggest mistake is re-ranking only your current shortlist. When the role changes, the people you already rejected deserve a second look, because some of them were a poor fit for the old role and a strong fit for the new one. This is the whole point of keeping a screened pipeline instead of a running shortlist: you can re-rank everyone against the new brief in one pass."
+      },
+      {
+        "p": "Concretely:"
+      },
+      {
+        "ul": [
+          "Re-run the full set of applicants against the updated criteria, not just the ones in your active stages.",
+          "Expect your order to change. The top of the old list may slide down; people from the maybe pile may climb.",
+          "Look specifically at anyone you passed on for being too junior or too senior, since a level change flips both groups.",
+          "Flag candidates you've already interviewed so you re-read their notes against the new bar, not the old one."
+        ]
+      },
+      {
+        "quote": "The people you already rejected deserve a second look, because some were a poor fit for the old role and a perfect fit for the new one."
+      },
+      {
+        "h": "Re-read, don't re-score, the people you've already met"
+      },
+      {
+        "p": "AI can re-rank resumes against new criteria in seconds. It cannot re-interview someone. If you've already talked to a candidate, you have signal the screener never sees: how they think, how they handled a follow-up, what they actually did versus what the resume claims. When the role changes, go back to those interview notes and judge them against the new bar yourself."
+      },
+      {
+        "p": "Sometimes this works in a candidate's favor. The person who was a shaky senior hire is a confident mid-level one. Sometimes it cuts the other way: the strong IC you loved now needs to manage people, and nothing in your notes tells you whether they can. In that case the fix is a targeted follow-up, not a rejection. Add one stage that tests the new requirement instead of re-running the whole loop."
+      },
+      {
+        "h": "Be straight with the people the change affects"
+      },
+      {
+        "p": "A mid-search change creates two awkward groups: people you're about to re-engage after passing on them, and people who were a great fit for the old role and are now out. Handle both plainly."
+      },
+      {
+        "ul": [
+          "If you're reopening a conversation with someone you passed on, say the role changed and you'd like to revisit. You don't owe a full explanation, but don't pretend the first rejection never happened.",
+          "If someone is now overqualified or no longer eligible, tell them the role moved and you don't want to waste their time. Keep them in your pipeline for the next fit instead of ghosting them.",
+          "If you've already scheduled interviews against the old brief, tell the candidate what shifted before they walk in. People can tell when the job they prepped for isn't the job in the room."
+        ]
+      },
+      {
+        "h": "Write down what changed, for the debrief"
+      },
+      {
+        "p": "When requirements move mid-search, the interview debrief gets messy, because half the panel is calibrated to the old role and half to the new one. Before anyone interviews against the new brief, write a short note: what changed, when, and what the new must-haves are. Share it with every interviewer. Otherwise you get a split verdict that's really just two different jobs being evaluated at once."
+      },
+      {
+        "p": "This also protects the decision later. If someone asks why your shortlist looks different than it did last week, you have a clean answer: the role changed on this date, here's the new brief, here's the pipeline re-ranked against it. That's a defensible trail, not a vibe."
+      },
+      {
+        "h": "The short version"
+      },
+      {
+        "p": "A role changing mid-search isn't a failure, it's normal. What matters is that your pipeline moves with it. Update the written criteria first, re-rank the whole pile and not just the survivors, re-read (don't re-score) anyone you've met, and be honest with the people the change touches. Done well, a mid-search change costs you an afternoon of re-ranking, not two weeks of starting over. **Start from the pipeline you already built, ranked against the role you actually have now.**"
+      }
+    ]
+  },
+  {
     "slug": "how-to-run-a-project-deep-dive-interview",
     "title": "How to run a project deep-dive interview",
     "category": "interviewing",
