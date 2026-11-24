@@ -3,6 +3,133 @@
 // prepending each new article so the newest sits first. Seeded empty.
 export const GENERATED_POSTS = [
   {
+    "slug": "how-to-write-application-screening-questions-that-filter-without-scari",
+    "title": "How to write application screening questions that filter without scaring off good people",
+    "category": "recruiting-ops",
+    "excerpt": "Screening questions can save you hours or cost you your best applicants. Here's how to write ones that actually sort, without padding your form into a chore.",
+    "author": {
+      "name": "Aster",
+      "role": "Content Studio"
+    },
+    "date": "2026-11-24",
+    "readMins": 6,
+    "tags": [
+      "screening",
+      "application-forms",
+      "candidate-experience",
+      "recruiting-ops"
+    ],
+    "body": [
+      {
+        "p": "Most application forms have a few extra questions bolted onto the end. Years of experience. Work authorization. A dropdown or two. They feel harmless, so nobody audits them. But those questions sit between a strong applicant and your pile, and a badly written one does one of two things: it lets everyone through (so it does nothing), or it quietly drops people you wanted to talk to."
+      },
+      {
+        "p": "Good screening questions earn their place. They answer something you genuinely need before an interview, they're honest about what's required, and they don't turn a five-minute application into a tax return. Here's how to write ones that pull their weight."
+      },
+      {
+        "h": "Only ask what changes your decision"
+      },
+      {
+        "p": "The test for every question is simple: **if the answer were the opposite, would you treat the application differently?** If not, the question is decoration. Delete it."
+      },
+      {
+        "p": "Plenty of form fields fail this test. Asking for a cover letter you never read. Asking \"Why do you want to work here?\" on the form instead of in the screening call, where you can actually follow up. Asking for years of experience when what you care about is whether someone has shipped the kind of work the role needs."
+      },
+      {
+        "p": "Keep the ones that gate a real requirement:"
+      },
+      {
+        "ul": [
+          "Work authorization or the right to work in a location, when you can't sponsor.",
+          "A non-negotiable license or certification (a nursing license, a CDL, a specific legal qualification).",
+          "Willingness to work a required schedule, shift pattern, or on-site day count.",
+          "A hard logistics fact, like being able to start within a window the team needs."
+        ]
+      },
+      {
+        "p": "Notice these are all facts, not judgments. That's the line. A form is good at collecting facts a person can't argue with. It's bad at judging quality, and that's where screening questions go wrong."
+      },
+      {
+        "h": "Separate knockouts from signal"
+      },
+      {
+        "p": "There are two kinds of screening questions, and mixing them up is where teams lose good people."
+      },
+      {
+        "p": "A **knockout** is a true pass/fail: without it, you genuinely cannot hire this person. Right to work. The license. That's it. Knockouts should be rare, and each one should survive the question \"would I really reject an otherwise perfect candidate over this?\" If the honest answer is \"well, it depends,\" it's not a knockout."
+      },
+      {
+        "p": "A **signal question** gives you useful context but shouldn't auto-reject anyone. \"How many years have you worked with Kubernetes?\" is signal, not a knockout. Someone with two years and a great track record can beat someone with six who coasted. Treat signal as something to read and weigh, never as a gate that runs without you."
+      },
+      {
+        "quote": "A knockout question should survive one test: would you really reject an otherwise perfect candidate over this?"
+      },
+      {
+        "p": "The failure mode is setting a signal question to auto-reject. \"Must have 5+ years\" with a hard cutoff drops the career changer who's done the work in three, and the senior person who rounded down out of modesty. You never see them. You just see a thinner pile and assume the market is tight."
+      },
+      {
+        "h": "Write for the honest applicant, not the gamer"
+      },
+      {
+        "p": "Every screening question gets answered by two kinds of people: the honest ones and the ones telling you what you want to hear. If your question is \"Are you proficient in Python? (yes/no),\" everyone who wants the job clicks yes. The honest beginner and the actual expert look identical, and you've learned nothing."
+      },
+      {
+        "p": "You can't out-design dishonesty entirely, but you can make honesty easier:"
+      },
+      {
+        "ul": [
+          "Ask for a fact, not a self-rating. \"Link to a project you built with React\" beats \"Rate your React skills 1 to 10.\"",
+          "Give ranges, not yes/no, when the truth is a spectrum. \"How long have you managed a team?\" with bands lets people answer accurately instead of rounding to impress.",
+          "Ask about the specific thing, not the category. \"Have you run a payroll migration?\" is harder to bluff than \"Are you experienced with HR systems?\""
+        ]
+      },
+      {
+        "p": "The goal isn't to catch liars. It's to make the honest answer the easy one, so the data you collect is worth reading."
+      },
+      {
+        "h": "Count your questions, then cut"
+      },
+      {
+        "p": "Every field you add costs you applicants. That isn't a reason to ask nothing, but it is a reason to be deliberate. A form with three sharp questions and a resume upload gets finished. A form with a resume upload, then nine questions re-asking what's already on the resume, gets abandoned by exactly the people who have other offers."
+      },
+      {
+        "p": "Watch for duplication. If a question is already answered by the resume, your screener (or you) will read it there. Asking someone to retype their last job title into a box is friction with no payoff. The strongest candidates have the least patience for it, so the tax lands hardest on the people you most want."
+      },
+      {
+        "note": "If a screening question re-asks something the resume already shows, it's not screening. It's data entry you're making the candidate do twice.",
+        "label": "Worth remembering"
+      },
+      {
+        "h": "Let the form do facts, let screening do judgment"
+      },
+      {
+        "p": "The cleanest division of labor is this: the application form collects the small set of hard facts you need to proceed, and everything that requires judgment happens later, where a person or a ranked read can weigh it in context."
+      },
+      {
+        "p": "This is also where an AI screener changes the math. You no longer need a wall of questions to pre-filter, because the system reads every resume against the role and ranks on fit, with the reasons attached. That frees your form to be short. Keep the two or three genuine knockouts, drop the signal questions you were using as crude filters, and let the ranking surface the strongest fits. You start from a shortlist instead of a form designed to shrink the pile by annoying people out of it."
+      },
+      {
+        "p": "A quick way to pressure-test what you've written: have someone outside the hire fill out your form cold. If they hesitate on a question, that's where a real candidate second-guesses and bounces. If they can't tell whether a question is a hard requirement or a nice-to-have, neither can your applicants, and the cautious ones will exclude themselves."
+      },
+      {
+        "h": "A short checklist before you publish"
+      },
+      {
+        "ul": [
+          "Does every question change a decision? If not, cut it.",
+          "Is each knockout truly pass/fail, or is it judgment in disguise?",
+          "Are signal questions set to inform, never to auto-reject?",
+          "Does any question re-ask what the resume already shows?",
+          "Could an honest applicant answer accurately without rounding up?",
+          "Would a strong, busy candidate finish this form, or close the tab?"
+        ]
+      },
+      {
+        "p": "Screening questions aren't where you win a hire, but they're an easy place to quietly lose one. Ask less, ask sharper, and keep the judgment calls for the stage that can actually make them. A shorter, honest form beats a long one that filters for patience instead of fit."
+      }
+    ]
+  },
+  {
     "slug": "how-to-re-rank-your-pipeline-when-the-role-changes-mid-search",
     "title": "How to re-rank your pipeline when the role changes mid-search",
     "category": "ai-hiring",
