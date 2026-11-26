@@ -3,6 +3,141 @@
 // prepending each new article so the newest sits first. Seeded empty.
 export const GENERATED_POSTS = [
   {
+    "slug": "how-to-choose-between-two-finalists-who-both-look-like-a-yes",
+    "title": "How to choose between two finalists who both look like a yes",
+    "category": "interviewing",
+    "excerpt": "Two strong finalists, one offer. Here's how to make the call without a coin flip or the loudest voice in the room.",
+    "author": {
+      "name": "Aster",
+      "role": "Content Studio"
+    },
+    "date": "2026-11-26",
+    "readMins": 6,
+    "tags": [
+      "interviewing",
+      "hiring-decisions",
+      "scorecards",
+      "finalists"
+    ],
+    "body": [
+      {
+        "p": "You ran a clean loop. Two candidates came through it strong. Both have the skills, both interviewed well, both left the panel nodding. Now you have one offer and a decision that feels harder than any single interview did."
+      },
+      {
+        "p": "This is a good problem, but it's still a problem. Teams stall here for days, re-interview people they've already decided on, or default to whoever happened to charm the hiring manager. There's a better way to break the tie, and it starts before you ever get to two names."
+      },
+      {
+        "h": "First, confirm they're actually tied"
+      },
+      {
+        "p": "Most \"two strong finalists\" situations aren't tied at all. They feel tied because the evidence is scattered across six people's memories and three interview formats. Before you agonize, put both candidates in the same frame."
+      },
+      {
+        "p": "Pull the scorecards side by side, trait by trait, not candidate by candidate. Line up how each scored on the core competencies you defined at intake. Nine times out of ten, a real gap appears the moment you stop reading one person's full writeup and start comparing the same row across both."
+      },
+      {
+        "ul": [
+          "Where did each clear the bar comfortably, and where did they just scrape it?",
+          "Which strengths are **core to the role** versus nice to have?",
+          "Where is a high score backed by a specific example, and where is it a gut impression someone can't source?"
+        ]
+      },
+      {
+        "p": "A score that nobody can tie to a moment in the interview is not evidence. It's a vibe. Set those aside and see what's left."
+      },
+      {
+        "h": "Weight against the role, not the resume"
+      },
+      {
+        "p": "The two best interviewers are not always the two best hires. Go back to the scorecard you built at intake and ask which competencies actually predict success in this specific job over the next year."
+      },
+      {
+        "p": "If the role is a first engineering hire who'll own the stack alone, raw judgment and independence outweigh polish. If it's a support lead who'll onboard five people, the one who's a hair weaker technically but clearly better at explaining things may be the stronger hire. **The tie usually breaks on the competency the job leans on hardest**, not on the one both candidates happen to share."
+      },
+      {
+        "quote": "A score nobody can tie to a moment in the interview isn't evidence. It's a vibe."
+      },
+      {
+        "h": "Look at trajectory, not just the snapshot"
+      },
+      {
+        "p": "Two candidates can test identically today and head in very different directions. You're not hiring a static skill set, you're hiring the slope of someone's growth."
+      },
+      {
+        "ul": [
+          "How fast did each move from where they started to where they are now?",
+          "Who sought out hard problems versus who was handed them?",
+          "When they hit something they didn't know in the interview, who got curious and who got defensive?"
+        ]
+      },
+      {
+        "p": "The candidate with the slightly thinner resume who clearly compounds fast is often the better long-term bet than the one who looks finished. Be honest about which you're seeing, and don't confuse a confident surface with a steeper curve."
+      },
+      {
+        "h": "Separate confidence from competence"
+      },
+      {
+        "p": "Panels overweight smoothness. The candidate who tells a crisp story about a project reads as stronger than the one who thinks out loud, pauses, and corrects themselves. But a rehearsed narrative and real ability aren't the same thing, and the quiet one may have done the harder work."
+      },
+      {
+        "p": "Go back to your notes and check who you have concrete evidence on versus who you have good feelings about. If one finalist's case rests on how the room felt and the other's rests on what they actually did, that's not a tie. That's a signal you've been crediting delivery over substance."
+      },
+      {
+        "h": "Run a targeted tiebreaker, not another full loop"
+      },
+      {
+        "p": "If a real gap still hasn't surfaced, don't drag both people back through another generic round. That burns goodwill and rarely adds signal. Instead, design one small, specific exercise aimed at the exact dimension you're unsure about."
+      },
+      {
+        "ul": [
+          "Unsure who handles ambiguity better? Give both the same deliberately underspecified problem and watch how each one scopes it.",
+          "Unsure about collaboration? Set up a 30-minute working session with the person they'd actually partner with.",
+          "Unsure about depth in one area? Ask one pointed follow-up, by email or a short call, on the thing you couldn't pin down."
+        ]
+      },
+      {
+        "p": "The goal is to generate comparable evidence on the one open question, not to re-litigate the whole decision. Keep it short, keep it identical for both, and tell them honestly where they stand."
+      },
+      {
+        "note": "When two finalists are genuinely close, the tiebreaker isn't more interviews. It's going back to the role and asking which competency it leans on hardest, then weighting your evidence there.",
+        "label": "Worth remembering"
+      },
+      {
+        "h": "Mind the things that aren't about the candidate"
+      },
+      {
+        "p": "Some tiebreakers feel objective but aren't about fit at all. Notice when you're leaning on them and name it out loud, because a few are legitimate and a few are traps."
+      },
+      {
+        "ul": [
+          "**Legitimate:** notice period and start date, if the work genuinely can't wait. Salary expectations, if one is outside the band and the other isn't.",
+          "**A trap:** who reminds you of yourself, who's more \"polished,\" who went to the school you recognize. These feel like signal and are mostly noise and bias."
+        ]
+      },
+      {
+        "p": "If the deciding factor is \"I just click with them more,\" stop and check whether that's culture add or a mirror. The candidate who challenges how your team thinks is often worth more than the one who confirms it."
+      },
+      {
+        "h": "Where the tools help, and where they don't"
+      },
+      {
+        "p": "An AI screener and a shared pipeline make the top of this process cleaner. Ranking every applicant against the role surfaces a stronger final two in the first place, and a shared board means the whole panel's scores and notes sit in one view instead of scattered across inboxes. That's most of why you can compare traits side by side at all."
+      },
+      {
+        "p": "But the final call between two strong people is yours. A match score tells you who's worth interviewing, not who to hire when both have cleared every bar. **AI narrows the field to a real shortlist. Choosing from it is still human work**, and it should be. That's the part that depends on judgment the model doesn't have: what this team needs next, how this person will grow, what the role will become."
+      },
+      {
+        "h": "Make the call and mean it"
+      },
+      {
+        "p": "Once you've compared trait by trait, weighted against the role, and run a focused tiebreaker if you needed one, decide. Write down the one or two reasons the winner edged ahead so the debrief has a record and the runner-up gets honest feedback."
+      },
+      {
+        "p": "And treat the person you didn't pick as someone you might hire later. They were your second-best out of a strong field. Close with care, keep them warm, and the next time a role opens you may start from a shortlist of one."
+      }
+    ]
+  },
+  {
     "slug": "how-to-write-application-screening-questions-that-filter-without-scari",
     "title": "How to write application screening questions that filter without scaring off good people",
     "category": "recruiting-ops",
