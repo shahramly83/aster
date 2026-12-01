@@ -3,6 +3,134 @@
 // prepending each new article so the newest sits first. Seeded empty.
 export const GENERATED_POSTS = [
   {
+    "slug": "how-to-screen-past-job-titles-that-mean-different-things-at-different",
+    "title": "How to screen past job titles that mean different things at different companies",
+    "category": "ai-hiring",
+    "excerpt": "A \"senior\" at one company is a mid-level at another. Here's how to screen for the work someone actually did, not the label on it.",
+    "author": {
+      "name": "Aster",
+      "role": "Content Studio"
+    },
+    "date": "2026-12-01",
+    "readMins": 6,
+    "tags": [
+      "ai-screening",
+      "job-titles",
+      "leveling",
+      "shortlisting"
+    ],
+    "body": [
+      {
+        "p": "Two resumes land for the same role. One says \"Senior Product Manager.\" The other says \"Product Manager.\" The obvious read is that the first candidate is further along. But the senior title came from a 12-person startup where everyone was senior, and the plain title came from a company with six PM levels where getting past \"Product Manager\" takes four years and a committee. On the work itself, the second candidate has run bigger launches with less support."
+      },
+      {
+        "p": "Job titles are the noisiest signal on a resume, and they sit right at the top where they anchor everything that follows. If your screening leans on them, human or AI, you will systematically over-rate people from loose-title companies and under-rate people from strict ones. Here is how to screen for the work instead of the label."
+      },
+      {
+        "h": "Why titles drift so much"
+      },
+      {
+        "p": "A title is a company's internal decision, not an industry standard. The same words carry different weight depending on where they were awarded:"
+      },
+      {
+        "ul": [
+          "**Company size and stage.** Early-stage companies inflate titles to compete on offers they can't match on cash. A \"Head of Marketing\" might be a team of one.",
+          "**Leveling systems.** Big companies have formal ladders with calibration. A promotion is earned against written criteria. Small companies often have no ladder at all.",
+          "**Function norms.** \"Engineer\" and \"Developer\" can mean the same job. \"Analyst\" spans someone pulling reports and someone building forecasting models.",
+          "**Title in lieu of pay.** Some teams hand out senior titles instead of raises. The title went up; the scope didn't.",
+          "**Geography and industry.** \"Vice President\" means something very different in banking than in a software startup."
+        ]
+      },
+      {
+        "p": "None of this is the candidate lying. It's just that the word \"senior\" is doing a different job on each resume. Treat it as a claim to verify, not a fact to rank on."
+      },
+      {
+        "h": "What actually carries the signal"
+      },
+      {
+        "p": "Underneath the title is the thing you care about: scope. What did this person own, how big was it, and how much did they do without help? Scope shows up in details that are harder to inflate than a title:"
+      },
+      {
+        "ul": [
+          "**Team and budget.** Did they manage people, and how many? Did they own a budget or a number?",
+          "**Surface area.** One product, one region, one system, or several? A \"PM\" who owned three product lines did more than a \"Senior PM\" who owned one feature.",
+          "**Decision rights.** Did they decide, recommend, or execute someone else's decision? The verbs matter: \"led,\" \"owned,\" \"shipped\" versus \"supported,\" \"assisted,\" \"contributed to.\"",
+          "**Outcomes with numbers.** Specific results (\"cut onboarding time from 9 days to 2\") tell you more about scope than any title.",
+          "**Ambiguity handled.** Did they build something from nothing, or operate a machine someone else built? Both are real, but they're different skills."
+        ]
+      },
+      {
+        "quote": "A title tells you what a company called someone. Scope tells you what they actually did. Rank on the second one."
+      },
+      {
+        "h": "How AI screening helps, and where it trips"
+      },
+      {
+        "p": "This is a place where a good AI screener earns its keep, because it doesn't get anchored the way a tired human reader does at resume 40. If you set it up right, it reads the bullet points under the title, pulls out the concrete scope, and ranks on the work. **The job title stops being the headline and becomes one data point among many.**"
+      },
+      {
+        "p": "But AI can also inherit the exact bias you're trying to avoid. Models trained on hiring data learn that \"Senior\" and brand-name employers correlate with being hired, so they can reward the label and the logo instead of the substance. A screener that quietly boosts anyone with \"Lead\" in their title, or anyone from a famous company, is just automating title inflation at scale."
+      },
+      {
+        "p": "So the fix is in how you point the tool:"
+      },
+      {
+        "ul": [
+          "**Rank against scope, not seniority words.** Write the role requirements in terms of what the person will own (\"runs launches end to end across 2+ product areas\"), not the title you plan to give it.",
+          "**Ask the screener to show its reasons.** A match score you can't inspect is a title-ranker you can't correct. Read why it ranked someone high. If the reasons are all \"title matches,\" retune.",
+          "**Watch for employer-brand leakage.** Spot-check whether candidates from unknown companies with strong scope rank below big-logo candidates with thin scope. If so, your screen is reading the logo."
+        ]
+      },
+      {
+        "note": "Set your role requirements in terms of scope and outcomes, not the title. Then both your AI screener and your interviewers are measuring the same real thing.",
+        "label": "Worth remembering"
+      },
+      {
+        "h": "Normalize titles yourself, on purpose"
+      },
+      {
+        "p": "The cleanest habit is to stop reading titles at face value and re-level every candidate against your own ladder before you compare them. You're asking one question: \"If this person worked here, what level would their last job have been?\" Answer that from the scope, and suddenly the two PMs from the opening are comparable."
+      },
+      {
+        "p": "A quick way to do it during screening:"
+      },
+      {
+        "ul": [
+          "Read the bullets first, cover the title, and estimate the level from the work alone.",
+          "Then uncover the title. If it's higher than the work suggests, that's a flag to probe, not a reason to reject.",
+          "If the title is lower than the work suggests, that's often a bargain: someone who did senior work without the title or, likely, the pay.",
+          "Write your estimate down next to their name. Now your shortlist is leveled on one scale."
+        ]
+      },
+      {
+        "h": "What to ask in the screen call"
+      },
+      {
+        "p": "When the resume leaves scope ambiguous, a five-minute conversation settles it. Good questions get past the title fast:"
+      },
+      {
+        "ul": [
+          "\"Walk me through what you owned in that role versus what the team owned.\"",
+          "\"How many people did the thing you're describing, and which parts were yours?\"",
+          "\"What could you decide on your own, and what needed sign-off?\"",
+          "\"Was this something you built or something you inherited and ran?\""
+        ]
+      },
+      {
+        "p": "You're not trying to catch anyone out. People with inflated titles usually describe their real scope honestly when you ask plainly, and people with modest titles often light up because someone finally asked about the work instead of the label."
+      },
+      {
+        "h": "The mistake in the other direction"
+      },
+      {
+        "p": "Don't overcorrect into treating every senior title as a red flag or every big-company title as hollow. A senior title earned against a strict ladder is strong evidence. A big-company PM who ran a nine-figure product really did run it. The point isn't to distrust titles; it's to stop ranking on them before you've checked what's underneath. **Verify, then weight.**"
+      },
+      {
+        "p": "When you screen on scope instead of labels, two good things happen at once. You stop passing on strong people whose companies were stingy with titles, and you stop over-indexing on people whose companies were generous with them. Your shortlist gets more honest, and the person you hire is the one who did the work, not the one with the better word in front of their name."
+      }
+    ]
+  },
+  {
     "slug": "how-to-choose-between-two-finalists-who-both-look-like-a-yes",
     "title": "How to choose between two finalists who both look like a yes",
     "category": "interviewing",
