@@ -3,6 +3,124 @@
 // prepending each new article so the newest sits first. Seeded empty.
 export const GENERATED_POSTS = [
   {
+    "slug": "how-to-tell-which-hiring-channels-are-actually-worth-it",
+    "title": "How to tell which hiring channels are actually worth it",
+    "category": "recruiting-ops",
+    "excerpt": "Most teams post a job everywhere and never check which source brought the people they hired. Here's how to track it without a data team.",
+    "author": {
+      "name": "Aster",
+      "role": "Content Studio"
+    },
+    "date": "2026-12-04",
+    "readMins": 6,
+    "tags": [
+      "source of hire",
+      "recruiting ops",
+      "hiring channels",
+      "pipeline",
+      "metrics"
+    ],
+    "body": [
+      {
+        "p": "Ask most teams where their best hires come from and you'll get a shrug or a guess. The job went up on three boards, got shared on LinkedIn, a couple of people referred friends, and somewhere in that mix the right person showed up. The role got filled, so nobody looked closer."
+      },
+      {
+        "p": "That's a quiet, expensive habit. You keep paying for boards that send you noise, keep ignoring the channel that quietly produces your strongest candidates, and keep spreading a small team's attention across sources that don't earn it. The fix isn't a new tool or a dashboard project. It's tracking a few things on purpose and reading them honestly."
+      },
+      {
+        "h": "Why \"we posted everywhere\" is a trap"
+      },
+      {
+        "p": "Posting everywhere feels safe. More reach, more applicants, more shots on goal. But reach and quality are not the same thing, and a flood of weak applications has a real cost: someone has to read them, respond to them, and reject them. A channel that sends 200 applicants and zero hires isn't free. It's a tax on your week."
+      },
+      {
+        "p": "The goal isn't the most applicants. It's the most **qualified** applicants per hour you spend. A board that sends you eight people, three of whom make your shortlist, beats a board that sends two hundred and buries the good ones."
+      },
+      {
+        "h": "Track the source at the moment you can"
+      },
+      {
+        "p": "The hard part of source tracking is that people lie, forget, or misremember. If you ask a candidate on their first interview where they found the role, you'll get fuzzy answers. Capture the source as close to the application as you can, when the system still knows:"
+      },
+      {
+        "ul": [
+          "Use a unique apply link or tracking tag per channel so the source is recorded automatically, not self-reported.",
+          "Keep referrals as their own explicit source, tagged to the person who referred, not lumped into \"other\".",
+          "For anything you can't auto-tag, add one required field on the application: \"How did you hear about this role?\" with a short dropdown, not a free-text box.",
+          "Tag the source once, at intake, and never overwrite it as the candidate moves through the pipeline."
+        ]
+      },
+      {
+        "p": "The point of tagging early is that it survives. By the time someone is a finalist, the origin story has been rewritten by a dozen conversations. The tag you set on day one is the honest record."
+      },
+      {
+        "h": "The two numbers that matter"
+      },
+      {
+        "p": "You only need two things per channel to make better decisions: **volume** (how many applicants it sends) and **yield** (what share of them make your shortlist). Volume tells you how hard a channel is working. Yield tells you whether that work is worth anything."
+      },
+      {
+        "p": "A channel with high volume and low yield is a busywork machine. It keeps your inbox full and your shortlist empty. A channel with low volume and high yield is a specialist: it doesn't send many people, but the ones it sends are right. Those are the ones worth protecting and investing in."
+      },
+      {
+        "quote": "The goal isn't the most applicants. It's the most qualified applicants per hour you spend."
+      },
+      {
+        "p": "If you want one more number, add time to shortlist per source: how long it takes a typical applicant from that channel to reach your shortlist. Fast, high-yield sources are where your attention should go first when a new role opens."
+      },
+      {
+        "h": "Separate source of application from source of hire"
+      },
+      {
+        "p": "These are two different questions and teams constantly blur them. Source of application tells you where volume comes from. Source of hire tells you where the person you actually hired came from. A board can dominate your application count and never produce a single hire, while referrals quietly account for half your offers off a tiny number of applicants."
+      },
+      {
+        "p": "Track both. If you only track applications, you'll keep feeding the loudest channel. If you only track hires, you won't have enough data to see a pattern, since any single role is a sample of one. Over a few roles, the two views together show you which channels fill the top of the funnel and which ones actually close."
+      },
+      {
+        "note": "Judge a channel by what reaches your shortlist and your offers, not by how many applications it dumps into your inbox. Volume is the easiest number to collect and the easiest one to be fooled by.",
+        "label": "Worth remembering"
+      },
+      {
+        "h": "Cut the channels that only look busy"
+      },
+      {
+        "p": "Once you've run two or three roles with clean source tags, patterns show up fast. You'll usually find a short list of channels doing the real work and a long tail of sources that send noise. Act on it:"
+      },
+      {
+        "ul": [
+          "Drop or pause boards that produce volume but never reach your shortlist. The money and the reading time are better spent elsewhere.",
+          "Double down on the high-yield channels: a referral program you actually run, a niche community, a specific board that fits the role.",
+          "Match the channel to the role. The source that works for a senior engineer is rarely the one that works for a first support hire.",
+          "Revisit the list each quarter. Channels drift. A board that was great last year can fill up with low-fit applicants as it grows."
+        ]
+      },
+      {
+        "p": "Be careful with small numbers. One great hire from a channel doesn't prove it's reliable, and one dud doesn't condemn it. Look for a pattern across several roles before you make a permanent call, and keep a cheap channel running a little longer if it's borderline."
+      },
+      {
+        "h": "Make it something you'll actually keep up"
+      },
+      {
+        "p": "The reason source tracking fails isn't that it's hard. It's that it's a chore nobody owns, so the tags drift, half the applicants come in as \"unknown\", and the data turns to mush. Keep it light enough to survive a busy week:"
+      },
+      {
+        "ul": [
+          "Automate the capture so a human isn't re-typing a source on every application.",
+          "Keep your source list short. Ten clean categories beat forty messy ones.",
+          "Put the numbers somewhere the whole team sees them, not in a spreadsheet one person opens quarterly.",
+          "Review source at your weekly pipeline check, not as a separate ritual you'll skip."
+        ]
+      },
+      {
+        "p": "If your pipeline already lives in one shared place, this is close to free. When every application lands in the same board with its source attached, Aster can show you where your shortlisted candidates and your hires came from without anyone building a report. The whole team reads from the same record, so the question \"where do our best people come from?\" has an answer instead of a guess."
+      },
+      {
+        "p": "You don't need a data team or a perfect model. You need to tag the source early, watch volume and yield over a handful of roles, and have the discipline to drop what isn't working. Do that and your next search starts in the channels that have earned it, not spread thin across every board you could find."
+      }
+    ]
+  },
+  {
     "slug": "how-to-screen-past-job-titles-that-mean-different-things-at-different",
     "title": "How to screen past job titles that mean different things at different companies",
     "category": "ai-hiring",
