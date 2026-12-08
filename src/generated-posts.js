@@ -3,6 +3,131 @@
 // prepending each new article so the newest sits first. Seeded empty.
 export const GENERATED_POSTS = [
   {
+    "slug": "how-to-interview-a-nervous-candidate-without-mistaking-nerves-for-a-no",
+    "title": "How to interview a nervous candidate without mistaking nerves for a no",
+    "category": "interviewing",
+    "excerpt": "Nerves hide real signal. Here's how to tell shaky delivery from shaky thinking, and interview so the answer reflects the candidate, not the adrenaline.",
+    "author": {
+      "name": "Aster",
+      "role": "Content Studio"
+    },
+    "date": "2026-12-08",
+    "readMins": 6,
+    "tags": [
+      "interviewing",
+      "candidate-experience",
+      "scorecards",
+      "bias"
+    ],
+    "body": [
+      {
+        "p": "Some candidates walk in calm and talk in clean paragraphs. Others sweat, stumble, lose the thread, and backtrack. The trap is reading those two as a strong candidate and a weak one, when often you're just watching two different nervous systems respond to the same stressful hour."
+      },
+      {
+        "p": "Interview nerves are not a reliable signal of competence. Plenty of excellent people are bad at being evaluated, and plenty of smooth talkers fall apart on the actual work. Your job is to separate **how someone performs under interview pressure** from **how they'd perform in the role**. Here's how to do that without lowering the bar or inventing excuses for a genuine miss."
+      },
+      {
+        "h": "Decide what nerves are actually hiding"
+      },
+      {
+        "p": "Before you can adjust, be precise about what nervousness tends to mask. In most interviews it affects delivery, not substance:"
+      },
+      {
+        "ul": [
+          "Pace: talking too fast, or freezing and going quiet.",
+          "Structure: jumping around instead of walking through a problem in order.",
+          "Recall: blanking on a detail they clearly know, then remembering it two questions later.",
+          "Confidence language: hedging everything, undercutting good answers with \"but I'm probably wrong.\""
+        ]
+      },
+      {
+        "p": "What nerves rarely fix or fake is the underlying reasoning. A candidate who panics can still get to the right answer slowly. A candidate who's genuinely out of their depth stays lost even once they relax. **The skill is waiting long enough to see which one you've got.**"
+      },
+      {
+        "h": "Lower the stakes in the first five minutes"
+      },
+      {
+        "p": "The opening of an interview sets the whole tone. If you start with the hardest question while the candidate is still finding their feet, you'll spend the rest of the hour watching them recover. A few deliberate moves cost you nothing and buy you better data:"
+      },
+      {
+        "ul": [
+          "Tell them the shape of the session up front: how long, how many topics, that you'll leave time for their questions. Uncertainty makes nerves worse.",
+          "Open with something they can't get wrong, like walking you through a project they chose. Early momentum carries forward.",
+          "Say out loud that thinking time is fine and you'd rather they pause than rush. Then actually stay quiet when they do.",
+          "Normalize notes. \"Feel free to jot things down\" gives anxious people a way to organize their thoughts instead of holding everything in their head."
+        ]
+      },
+      {
+        "p": "None of this makes the interview easier in a way that inflates scores. It just removes friction that has nothing to do with the job."
+      },
+      {
+        "h": "Give the answer room before you judge it"
+      },
+      {
+        "p": "The most common mistake with a nervous candidate is cutting in. They pause, you feel the silence, you rephrase or add a hint, and now you've changed the question. Count to five in your head before you fill a gap. A surprising amount of good thinking happens in second four."
+      },
+      {
+        "p": "When an answer comes out tangled, separate the delivery from the content before you write anything down. Ask yourself: did they reach a sound conclusion by a messy route, or is the route messy because the thinking is? Those look identical for the first thirty seconds and completely different by the end. Follow up with \"walk me back through the key step\" and you'll usually find out which."
+      },
+      {
+        "quote": "Nerves scramble the delivery, not the reasoning. Wait long enough and the two stop looking alike."
+      },
+      {
+        "h": "Use formats that don't punish performance anxiety"
+      },
+      {
+        "p": "Some interview formats put a spotlight on exactly the thing nerves attack: live, verbal, on-the-spot recall in front of strangers. If a candidate is shaky, a parallel path can surface the same signal with less adrenaline:"
+      },
+      {
+        "ul": [
+          "A short working session where they solve a realistic problem with you, screen shared, is closer to real work and less like a performance.",
+          "A take-home or practical task, kept small and respectful of their time, lets you see thinking without the audience effect.",
+          "Sending one or two questions a few minutes ahead gives anxious candidates a chance to organize, which rewards preparation, not glibness."
+        ]
+      },
+      {
+        "p": "The goal isn't to coddle anyone. It's to make sure you're measuring the work, not stage presence, unless the role genuinely demands live-under-pressure composure (sales demos, on-call incident calls, exec briefings). If it does, say so, and test it on purpose rather than by accident."
+      },
+      {
+        "h": "Score the signal, not the smoothness"
+      },
+      {
+        "p": "A scorecard is your best defense against rewarding charisma. Write down the specific competencies the role needs, and rate each one against evidence, not vibe. When you review your notes, check whether a low rating is backed by something the candidate actually got wrong, or just by how uncertain they sounded while getting it right."
+      },
+      {
+        "p": "Two questions catch most nerves-driven misjudgments:"
+      },
+      {
+        "ul": [
+          "\"What did they get wrong?\" If you can't name a concrete error, a low score is probably a reaction to delivery, not substance.",
+          "\"Would this have been a yes in writing?\" If the same answer would impress you in a document, the problem is the format, not the person."
+        ]
+      },
+      {
+        "note": "Separate delivery from reasoning on every answer. If you can't point to something a candidate actually got wrong, you may be scoring their nerves.",
+        "label": "Worth remembering"
+      },
+      {
+        "h": "Watch for the opposite failure too"
+      },
+      {
+        "p": "The flip side of over-penalizing nerves is over-rewarding polish. A confident, rehearsed candidate can glide through a loop without ever being pinned down. Hold both to the same standard: ask the smooth candidate to go a layer deeper, show the messy middle, defend a tradeoff. **Composure is not competence, and anxiety is not incompetence.** Both need the same evidence before they count."
+      },
+      {
+        "p": "This matters for fairness as well as accuracy. Interview anxiety isn't evenly distributed. First-time job seekers, people interviewing in a second language, candidates from backgrounds where self-promotion isn't the norm, and neurodivergent candidates can all present as \"nervous\" in ways that have nothing to do with how they'd do the work. A process that quietly favors the most comfortable performer narrows your pool in ways you never meant to."
+      },
+      {
+        "h": "Close the loop in the debrief"
+      },
+      {
+        "p": "When you regroup with the panel, flag it explicitly if a candidate was visibly nervous. It's easy for \"seemed shaky\" to harden into \"not strong\" by the time three interviewers compare notes, and nobody remembers it started as a comment about delivery. Make someone name the actual evidence. If the concern survives that test, it's real. If it dissolves into \"I just wasn't sure,\" you've caught a bias before it cost you a good hire."
+      },
+      {
+        "p": "Nervousness is one of the noisiest signals in an interview and one of the easiest to misread as a verdict. Build a little slack into the opening, give answers room to finish, test the work through more than one format, and score against evidence instead of ease. You won't lower the bar. You'll just stop letting adrenaline decide who clears it."
+      }
+    ]
+  },
+  {
     "slug": "how-to-tell-which-hiring-channels-are-actually-worth-it",
     "title": "How to tell which hiring channels are actually worth it",
     "category": "recruiting-ops",
