@@ -3,6 +3,134 @@
 // prepending each new article so the newest sits first. Seeded empty.
 export const GENERATED_POSTS = [
   {
+    "slug": "how-to-plan-interviewer-capacity-before-it-becomes-the-bottleneck",
+    "title": "How to plan interviewer capacity before it becomes the bottleneck",
+    "category": "recruiting-ops",
+    "excerpt": "Open roles don't stall because candidates dry up. They stall because nobody has an hour free to interview. Here's how to plan interviewer time like the scarce resource it is.",
+    "author": {
+      "name": "Aster",
+      "role": "Content Studio"
+    },
+    "date": "2026-12-15",
+    "readMins": 6,
+    "tags": [
+      "interviewer-capacity",
+      "hiring-process",
+      "scheduling",
+      "pipeline"
+    ],
+    "body": [
+      {
+        "p": "Most hiring plans track roles, candidates, and timelines. Almost none track the one resource every stage depends on: the hours your team can actually spend interviewing. You can have a full pipeline, a sharp job post, and an AI screener handing you a clean shortlist, and still watch a role sit for three weeks because the two people qualified to run the technical round are both heads-down on a launch."
+      },
+      {
+        "p": "Interviewer capacity is the quiet constraint behind most slow hires. It rarely shows up in a report, because the symptom looks like something else: candidates going cold, loops dragging, a hiring manager asking why the pipeline isn't moving. The honest answer is usually that there was no one free to talk to them. This piece is about treating interview time as a budget you plan, not a favor you beg for each week."
+      },
+      {
+        "h": "Why capacity is the real bottleneck"
+      },
+      {
+        "p": "Sourcing and screening have gotten faster. A screener can read every resume as it arrives and rank a shortlist in an afternoon. What hasn't sped up is a human sitting down for 45 focused minutes, then writing up notes, then showing up to a debrief. That work is fixed, and it competes directly with the interviewer's actual job."
+      },
+      {
+        "p": "When you open three roles at once and each has a four-stage loop, the math gets heavy fast. A single onsite loop might pull in five people for an hour each, plus a half-hour debrief. Run that for six finalists across three roles and you've quietly committed dozens of hours from a small group, usually the same senior people everyone wants on every panel."
+      },
+      {
+        "p": "The result is a hidden queue. Candidates don't see a capacity shortage; they see slow replies and long gaps. **The best ones read that as disinterest and take another offer.**"
+      },
+      {
+        "quote": "Open roles rarely stall for lack of candidates. They stall for lack of an hour on someone's calendar."
+      },
+      {
+        "h": "Map the load before you post"
+      },
+      {
+        "p": "Before a role goes live, work out what it will actually cost in interviewer time. You don't need a spreadsheet model, just an honest count of the hours per finalist and how many finalists you expect to run."
+      },
+      {
+        "ul": [
+          "List every stage in the loop and who runs it. Note the real time cost, including prep, the interview itself, and write-up.",
+          "Estimate how many candidates reach each stage. If you screen eight to phone-screen three to onsite one hire, the onsite is cheap but the phone screens add up.",
+          "Identify your single points of failure: stages only one or two people can run. Those are your true capacity ceiling, not the team average.",
+          "Add the recurring load, debriefs and weekly reviews, that scales with the number of live roles."
+        ]
+      },
+      {
+        "p": "Once you see the total, you can decide whether to open all three roles now or stagger them. Staggering by even a week can keep loops moving instead of letting all of them crawl."
+      },
+      {
+        "h": "Spread the load, don't concentrate it"
+      },
+      {
+        "p": "Capacity problems almost always trace back to a short bench. The same senior engineer runs every technical screen; the same manager sits on every panel. When they're busy, everything downstream of them stops."
+      },
+      {
+        "p": "The fix is to widen who can run each stage. That takes deliberate work, but it pays back every open role after:"
+      },
+      {
+        "ul": [
+          "Train a second and third interviewer for each stage, so no loop depends on one calendar.",
+          "Give newer interviewers the earlier, lower-stakes stages first (screening calls), and pair them on harder rounds until they're calibrated.",
+          "Keep a clear scorecard for each stage so a swapped-in interviewer evaluates against the same bar, not their own gut.",
+          "Protect a standing block of interview time on key calendars each week, so the hours exist before the candidate does."
+        ]
+      },
+      {
+        "note": "A loop that only one person can run isn't a loop, it's a single point of failure. Every stage should have at least two people who can run it to the same standard.",
+        "label": "Worth remembering"
+      },
+      {
+        "h": "Cut the waste, not the rigor"
+      },
+      {
+        "p": "Some capacity you don't need to add; you need to stop spending it badly. Audit your loop and you'll usually find hours going to low-value steps."
+      },
+      {
+        "ul": [
+          "Stages that never change the decision. If no candidate has failed a round in a year, it's probably a rubber stamp. Cut it or merge it.",
+          "Redundant coverage. Two interviewers assessing the same skill in separate hours is one hour you can give back.",
+          "Interviews that a shorter, structured conversation would cover. A focused 30-minute round with a clear rubric often beats a rambling hour.",
+          "Debriefs that could be a shared scorecard. If everyone already logged a clear verdict, the meeting can be ten minutes, not forty."
+        ]
+      },
+      {
+        "p": "The goal isn't to make interviewing shallower. It's to spend every interviewer hour on a question that actually moves the hire. A tighter loop where each stage earns its place protects both your capacity and your candidates' time."
+      },
+      {
+        "h": "Protect the schedule with the right defaults"
+      },
+      {
+        "p": "Even with a healthy bench, scheduling friction eats capacity. Every round of back-and-forth email to find a slot is time nobody bills to the hire but everyone pays for. This is where automation earns its keep: a single link that lets a candidate self-book against your interviewers' real availability, with the video invite created automatically, turns a two-day email thread into a two-minute action."
+      },
+      {
+        "p": "That matters for capacity because it keeps booked hours from leaking. When scheduling is manual, slots go unfilled, interviewers hold time that never gets used, and the coordinator becomes the bottleneck instead of the interviewers. Let the system handle the logistics so your limited human hours go to the conversation, not the calendar Tetris."
+      },
+      {
+        "h": "Watch the signals that capacity is slipping"
+      },
+      {
+        "p": "You don't need a data team to catch a capacity crunch early. A few numbers from your pipeline will tell you before candidates start dropping:"
+      },
+      {
+        "ul": [
+          "Time from shortlist to first interview. If this is creeping up, you're out of slots, not out of candidates.",
+          "Reschedule rate. Frequent bumps mean interviewers are overcommitted.",
+          "Load concentration. If three people appear on most of your loops, you're one busy week from a stall.",
+          "Gaps between stages. Long waits mid-loop are where strong candidates go cold."
+        ]
+      },
+      {
+        "p": "Review these in your weekly pipeline check alongside the roles themselves. When the signal turns, you have options: stagger a role, pull in a trained backup, or trim a stage, instead of discovering the problem when an offer falls through."
+      },
+      {
+        "h": "The payoff"
+      },
+      {
+        "p": "Planning interviewer capacity isn't glamorous, and it won't show up in a highlight reel. But it's the difference between a shortlist that converts and one that sits. Screening gets you to a strong shortlist in an afternoon. **Capacity is what decides whether that shortlist becomes a hire or a list of people who got away.** Budget the hours, widen the bench, cut the waste, and let software handle the scheduling. The roles that used to stall will start to close."
+      }
+    ]
+  },
+  {
     "slug": "how-to-spot-resumes-that-game-your-ai-screener",
     "title": "How to spot resumes that game your AI screener",
     "category": "ai-hiring",
