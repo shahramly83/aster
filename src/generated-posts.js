@@ -3,6 +3,149 @@
 // prepending each new article so the newest sits first. Seeded empty.
 export const GENERATED_POSTS = [
   {
+    "slug": "how-to-tell-what-a-candidate-actually-did-when-they-keep-saying-we",
+    "title": "How to tell what a candidate actually did when they keep saying 'we'",
+    "category": "interviewing",
+    "excerpt": "Strong candidates often describe team wins. Here's how to find their real contribution without making the interview feel like an interrogation.",
+    "author": {
+      "name": "Aster",
+      "role": "Content Studio"
+    },
+    "date": "2026-12-17",
+    "readMins": 6,
+    "tags": [
+      "behavioral-interviews",
+      "interview-questions",
+      "scorecards",
+      "hiring-signal"
+    ],
+    "body": [
+      {
+        "p": "Ask a candidate about a project they're proud of and you'll often hear a clean, confident story. The team shipped the migration. We cut onboarding time in half. We turned the account around. All true, probably. But a hiring decision needs to know what *this person* did inside that win, and \"we\" quietly hides it."
+      },
+      {
+        "p": "The reflex is to assume the worst (they're taking credit) or the best (they're being modest). Both are guesses. The better move is to treat \"we\" as a normal, honest way people talk about work, then ask the follow-ups that separate the candidate from the group they were standing in."
+      },
+      {
+        "h": "Why \"we\" isn't a red flag by itself"
+      },
+      {
+        "p": "Good collaborators genuinely think in teams. Someone who says \"I rebuilt the checkout flow\" when nine people touched it might be a worse hire than the person who says \"we.\" So don't score the pronoun. Score what you learn after you dig."
+      },
+      {
+        "p": "There are really three things hiding behind a team story, and you want to tell them apart:"
+      },
+      {
+        "ul": [
+          "**The driver:** set direction, made the call, unblocked people, owned the outcome.",
+          "**The strong contributor:** did a hard, specific piece of the work well, inside someone else's plan.",
+          "**The passenger:** was in the room, learned a lot, and is describing the team's win as their own."
+        ]
+      },
+      {
+        "p": "All three can say the exact same sentence. The interview's job is to find out which one is sitting in front of you, and a driver for one project can be a passenger on the next, so you're testing the story, not the person's worth."
+      },
+      {
+        "h": "Ask for the scene, not the summary"
+      },
+      {
+        "p": "Rehearsed answers live at the summary level: goals, results, lessons. Real memory lives in the details. So pull the candidate down from the summary into the specific moment:"
+      },
+      {
+        "ul": [
+          "\"Walk me through the day you realized the first approach wasn't working.\"",
+          "\"Who disagreed with that decision, and how did it get resolved?\"",
+          "\"What was on your screen that week? What were you personally doing?\"",
+          "\"When it broke at 2am, who got the call?\""
+        ]
+      },
+      {
+        "p": "People who did the work can go deep without hesitating. They remember the annoying edge case, the name of the stakeholder who pushed back, the thing they'd do differently. People who were adjacent to the work get vaguer as you get more specific, not more detailed. That gradient is your signal."
+      },
+      {
+        "quote": "Don't score the pronoun. Score what you learn after you dig."
+      },
+      {
+        "h": "Split the 'we' into roles"
+      },
+      {
+        "p": "When a candidate describes a team effort, ask them to map it. This feels natural and tells you a lot:"
+      },
+      {
+        "ul": [
+          "\"How many people were on it, and who did what?\"",
+          "\"What part would have fallen over if you weren't there?\"",
+          "\"What did you own end to end, versus contribute to?\"",
+          "\"If I talked to your lead, what would they say was your piece?\""
+        ]
+      },
+      {
+        "p": "That last one is quietly powerful. It asks the candidate to describe themselves through someone else's eyes, which is harder to inflate on the spot. A strong contributor will give you a crisp, bounded answer: \"I owned the data layer, someone else owned the UI.\" A passenger tends to keep the scope blurry because the blur is doing the work."
+      },
+      {
+        "h": "Listen for the switch from 'we' to 'I'"
+      },
+      {
+        "p": "The most useful thing in these answers is where the pronoun changes on its own. Most people narrate honestly if you let them. They'll say \"we decided\" and then, a sentence later, \"so I rewrote the whole scoring function over the weekend.\" The \"I\" shows up naturally at the parts they actually did. If the entire story stays in \"we\" even under specific questioning, that's worth noting, not as a lie, but as a gap you couldn't close."
+      },
+      {
+        "p": "The reverse is also worth catching: a candidate who says \"I\" for everything, including things that clearly took a team, may struggle to share credit or work inside one. You're not rewarding \"I\" and punishing \"we.\" You're checking that the pronouns match the reality of the work."
+      },
+      {
+        "h": "Separate contribution from outcome"
+      },
+      {
+        "p": "A team hit the number. That doesn't tell you the candidate was the reason, and it doesn't tell you they'd repeat it somewhere else. Ask about the parts that reveal their actual thinking, not just the result:"
+      },
+      {
+        "ul": [
+          "\"What did you try that didn't work?\"",
+          "\"What would you do differently if you ran it again?\"",
+          "\"What was the hardest trade-off, and how did you decide?\""
+        ]
+      },
+      {
+        "p": "Someone who truly drove the work has opinions about the decisions. They can tell you the roads not taken. A passenger usually can only tell you the happy path, because that's the version that got retold afterward."
+      },
+      {
+        "note": "A candidate who can only describe the outcome, never the decisions, was probably near the work, not driving it. Make that distinction explicit in your notes.",
+        "label": "Worth remembering"
+      },
+      {
+        "h": "Keep it a conversation, not a cross-examination"
+      },
+      {
+        "p": "The goal is to find the truth, not to catch someone out. If your follow-ups sound like a prosecutor, good candidates get defensive and start performing, which buries the exact signal you want. A few things keep it human:"
+      },
+      {
+        "ul": [
+          "Frame curiosity, not suspicion: \"I'd love the behind-the-scenes version.\"",
+          "Give credit as you go: \"Sounds like a real team effort, which part was yours?\"",
+          "Normalize the team: \"Nobody ships this alone, so I'm just trying to see your piece clearly.\"",
+          "Let silence do some work. People fill it with detail."
+        ]
+      },
+      {
+        "p": "Done right, strong candidates enjoy this. They *want* to talk about the hard parts they owned. It's the thin stories that get uncomfortable under specific questions, and that discomfort is itself information."
+      },
+      {
+        "h": "Write it down so the debrief can use it"
+      },
+      {
+        "p": "After the interview, your scorecard should capture contribution, not just impression. \"Great project story\" helps no one. Instead, note the concrete claim and how well it held up: **what they said they owned, what they could back with detail, and where the story went vague.** That gives the debrief something to weigh instead of a vibe."
+      },
+      {
+        "p": "This is also where AI screening and the human interview divide cleanly. A resume and a screener can tell you a candidate was on a team that shipped something impressive. They can rank that signal and put the person in front of you faster. What they can't do is sit in the room and ask \"which part was yours?\" That question, and knowing how to follow it, is the interview's actual job."
+      },
+      {
+        "h": "The one-line version"
+      },
+      {
+        "p": "\"We\" is how honest people describe teamwork. Your task isn't to penalize it, it's to gently resolve it: get specific, ask who did what, listen for where \"I\" shows up on its own, and separate what the candidate did from what the team achieved. Do that and you'll stop guessing about ownership, and start deciding on it."
+      }
+    ]
+  },
+  {
     "slug": "how-to-plan-interviewer-capacity-before-it-becomes-the-bottleneck",
     "title": "How to plan interviewer capacity before it becomes the bottleneck",
     "category": "recruiting-ops",
