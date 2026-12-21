@@ -3,6 +3,127 @@
 // prepending each new article so the newest sits first. Seeded empty.
 export const GENERATED_POSTS = [
   {
+    "slug": "how-to-screen-for-employment-gaps-without-penalizing-the-wrong-people",
+    "title": "How to screen for employment gaps without penalizing the wrong people",
+    "category": "ai-hiring",
+    "excerpt": "A gap on a resume isn't a reason. Here's how to screen candidates with time away from work fairly, and where AI helps or hurts.",
+    "author": {
+      "name": "Aster",
+      "role": "Content Studio"
+    },
+    "date": "2026-12-21",
+    "readMins": 6,
+    "tags": [
+      "screening",
+      "fair-hiring",
+      "resume-review",
+      "ai-hiring"
+    ],
+    "body": [
+      {
+        "p": "A six-month gap on a resume tells you one thing for certain: the person wasn't in a job for six months. It tells you nothing about why. Yet gaps quietly sink good candidates all the time, because a reviewer skimming forty resumes reads an unexplained space between two dates as a risk, and moves on to the next one."
+      },
+      {
+        "p": "That instinct is expensive. People take time out for caregiving, illness, layoffs, relocation, study, a startup that didn't make it, or a deliberate break. None of those predict how someone performs in the role you're hiring for. The job of screening is to judge fit for the work, not to penalize the shape of a career. Here's how to do that without pretending gaps don't exist, and where an AI screener helps or quietly makes it worse."
+      },
+      {
+        "h": "Why gaps get punished when nobody decides to punish them"
+      },
+      {
+        "p": "Almost no one sits down and writes \"reject anyone with a gap\" into their process. The damage is subtler. It happens through three habits:"
+      },
+      {
+        "ul": [
+          "**Date math as a proxy for commitment.** A reviewer infers that continuous employment equals reliability, which it doesn't. Plenty of job-hoppers never had a gap, and plenty of steady performers took a year off.",
+          "**The comparison trap.** When one candidate has an unbroken timeline and another has a gap, the unbroken one looks safer by contrast, even if the gapped candidate is stronger on the actual skills.",
+          "**Silence read as a red flag.** A gap with no explanation gets filled in by the reviewer's imagination, and imagination defaults to the worst case."
+        ]
+      },
+      {
+        "p": "An AI screener can inherit all three, and faster. If your model or ruleset leans on \"years of continuous experience\" or treats recent activity as a positive signal, it will down-rank gapped candidates at scale, silently, across every role. That's the part worth catching early."
+      },
+      {
+        "h": "What AI can and can't do with a gap"
+      },
+      {
+        "p": "Be honest about the tool. An AI screener reads what's on the page. It can parse dates, spot a gap, and extract the skills and experience around it. It cannot know that the eighteen-month gap was parental leave, or that the candidate ran a small business during it that they chose not to list. It only sees the absence."
+      },
+      {
+        "p": "So the useful framing is: **let AI rank on evidence of skill, not on the continuity of the timeline.** A good screener scores someone on whether their experience matches the role. A gap is not evidence against the skills already demonstrated before and after it. If your ranking drops a candidate purely because of a date range, that's a signal the screener is scoring the wrong thing."
+      },
+      {
+        "quote": "A gap is the absence of information, not the presence of a problem. Treat it as a question, not a verdict."
+      },
+      {
+        "h": "Set your screener up to judge the work, not the timeline"
+      },
+      {
+        "p": "Before you trust rankings on a role where gaps are likely (returnships, parents re-entering, post-layoff markets), check a few things:"
+      },
+      {
+        "ul": [
+          "**Rank against role requirements, not tenure.** Make sure your criteria describe skills and outcomes (\"shipped X\", \"managed Y\"), not \"continuous employment\" or \"currently employed\". The second kind quietly filters out people who are between jobs, which includes most of the people actively looking.",
+          "**Don't reward recency of the last job.** \"Most recent role ended recently\" is not a quality signal. Someone laid off eight months ago can be your strongest hire.",
+          "**Read the summary, not just the score.** A screener that produces a one-line summary and match reasons lets you see why someone ranked where they did. If the reason is skills, good. If the gap is doing the work, you've found the leak.",
+          "**Spot-check your maybe pile for gaps.** Pull ten mid-ranked candidates and look at how many have a gap. If gapped candidates cluster below the line, your criteria are probably punishing the gap, not the skills."
+        ]
+      },
+      {
+        "note": "A screener should tell you a candidate is a weak match because they're missing the skills, not because their dates have a hole in them. If the gap is the reason, fix the criteria.",
+        "label": "Worth remembering"
+      },
+      {
+        "h": "Handle the gap in the conversation, not the cut"
+      },
+      {
+        "p": "The right place to learn about a gap is a screening call, not the resume pile. A gap is a question, and questions get answered by asking, not by guessing. The trick is to ask in a way that's neutral and brief, then move on."
+      },
+      {
+        "p": "A simple, non-loaded version works: \"I see a break between these two roles, can you tell me a bit about that period?\" Then listen for what actually matters:"
+      },
+      {
+        "ul": [
+          "**Did they keep a hand in the field?** Freelance, open-source, a course, a side project. Useful, but not required.",
+          "**Are they current on the things the role needs?** For fast-moving work, this is a fair thing to probe. For most roles, a few months away changes nothing.",
+          "**Is the reason settled?** You're not entitled to the details. \"Family reasons, now resolved\" is a complete answer. Pushing further is both rude and legally risky in many places."
+        ]
+      },
+      {
+        "p": "What you're checking is readiness for the work, not the morality of how they spent the time. If the skills hold up, the gap is a non-issue."
+      },
+      {
+        "h": "Watch the line between fair and illegal"
+      },
+      {
+        "p": "Gaps often correlate with protected characteristics: parental leave, disability, medical treatment, caregiving. Screening someone out because of a gap that stems from one of these can cross into discrimination, depending on your jurisdiction. Two practical guardrails:"
+      },
+      {
+        "ul": [
+          "**Never ask why in a way that fishes for protected information.** Keep the question about readiness and recency, not personal circumstances.",
+          "**Make sure the gap isn't doing silent work in your automated ranking.** If an AI screener systematically down-ranks gapped candidates, and gaps track with, say, parental leave, you have an adverse-impact problem you can't see. This is exactly the kind of thing to audit when you check your screener for bias."
+        ]
+      },
+      {
+        "h": "A short checklist for the next time you open the pile"
+      },
+      {
+        "p": "When gaps show up, run through this before anyone gets cut:"
+      },
+      {
+        "ul": [
+          "Am I scoring skills and outcomes, or continuity of dates?",
+          "Is my screener's criteria free of \"currently employed\" and \"continuous experience\" language?",
+          "Did I read the match reasons, or just the number?",
+          "Am I saving the gap question for a call instead of using it to reject?",
+          "Would this candidate clear the bar if I covered the dates and read only the skills?"
+        ]
+      },
+      {
+        "p": "That last question is the honest test. If someone's experience matches the role and you'd hire them with the dates hidden, the gap was never the reason to pass. It was just the easiest thing to point at. **Screen for the work, ask about the rest, and you'll keep people in your pipeline who most teams quietly lose.**"
+      }
+    ]
+  },
+  {
     "slug": "how-to-tell-what-a-candidate-actually-did-when-they-keep-saying-we",
     "title": "How to tell what a candidate actually did when they keep saying 'we'",
     "category": "interviewing",
