@@ -3,6 +3,120 @@
 // prepending each new article so the newest sits first. Seeded empty.
 export const GENERATED_POSTS = [
   {
+    "slug": "how-to-run-a-fair-process-when-an-internal-candidate-applies",
+    "title": "How to run a fair process when an internal candidate applies",
+    "category": "recruiting-ops",
+    "excerpt": "An internal applicant changes the dynamics of a search. Here's how to give them a real shot without tilting the process or breaking trust.",
+    "author": {
+      "name": "Aster",
+      "role": "Content Studio"
+    },
+    "date": "2026-12-24",
+    "readMins": 6,
+    "tags": [
+      "internal-mobility",
+      "hiring-process",
+      "fairness",
+      "pipeline"
+    ],
+    "body": [
+      {
+        "p": "An internal candidate applies for your open role. Suddenly the search is about more than finding the best person. You have someone who already works here, who has a manager, a reputation, and a Slack history with half the hiring panel. Handle it well and you keep a good employee and maybe fill the role faster. Handle it badly and you demoralize a strong performer, waste external candidates' time, or hire someone the team quietly resented before day one."
+      },
+      {
+        "p": "The hard part is that both failure modes feel like fairness. Lean too far toward the internal person and the external pipeline becomes theater. Lean too far the other way, overcorrecting so nobody can accuse you of favoritism, and you put your own employee through a harder bar than a stranger. The goal is one standard, applied to everyone, with the internal candidate's extra context used honestly rather than smuggled in."
+      },
+      {
+        "h": "Decide the real intent before anyone applies"
+      },
+      {
+        "p": "The first question is not about the candidate. It is about the role. Is this a genuinely open search where the best applicant wins, or is it effectively an internal promotion that you are posting externally for compliance or optics? Both are legitimate. Pretending the second is the first is not."
+      },
+      {
+        "p": "If a manager already wants to promote someone and the posting is a formality, say so internally and keep the external footprint small. Do not run 40 people through screening calls for a decision that was made in advance. If it is a true open search, commit to that out loud, including to the internal candidate, so they know they are competing and not coronated."
+      },
+      {
+        "ul": [
+          "**Open search:** the strongest applicant wins, internal or external, same bar for everyone.",
+          "**Internal-first:** you evaluate the internal candidate against the bar, and only open externally if they fall short.",
+          "**Formality posting:** the decision is effectively made; keep external involvement minimal and honest."
+        ]
+      },
+      {
+        "note": "The unfair thing is not having an internal candidate. It is being unclear, even to yourself, about whether the search is actually open.",
+        "label": "Worth remembering"
+      },
+      {
+        "h": "Hold the bar steady, not the process"
+      },
+      {
+        "p": "A common mistake is treating fairness as sameness. People insist the internal candidate sit through the identical loop as external applicants, including a screening call that covers things you already know and a culture conversation with people they eat lunch with. That is not fairness. That is pretending you have no information when you have a lot."
+      },
+      {
+        "p": "What should stay constant is **the bar**: the same scorecard, the same definition of what good looks like, the same evidence required to clear each competency. What can flex is how you gather that evidence. For an external candidate you infer their collaboration style from an interview. For an internal one you can ask people who have actually worked with them. That is better data, not preferential treatment, as long as you hold them to the same standard it produces."
+      },
+      {
+        "quote": "Fairness is one bar for everyone, not one script for everyone."
+      },
+      {
+        "p": "Practically, that means you can skip the redundant stages and replace them with real internal signal. Drop the screening call. Keep the technical or role-specific assessment, because past performance in a different context does not automatically prove fit for this one. Add structured input from current colleagues, collected the same way you would collect a reference, with specific questions rather than a thumbs up."
+      },
+      {
+        "h": "Keep the internal candidate's manager in a defined lane"
+      },
+      {
+        "p": "The internal candidate's current manager is both a crucial source and a conflicted one. They may want to keep a good person on their team, or they may be quietly hoping to move them along. Either way, their opinion carries weight it should not always get."
+      },
+      {
+        "p": "Give the manager a specific, bounded role: confirm performance facts, speak to demonstrated skills, flag genuine concerns. Keep them out of the final decision for the new role unless they are the hiring manager. And handle timing carefully. An employee should not learn their manager has been consulted about an application they were told was confidential. Agree up front on who knows what and when."
+      },
+      {
+        "ul": [
+          "Ask the manager about observed behavior and results, not whether they would \"be sad to lose them.\"",
+          "Separate the retention conversation from the hiring decision. They are different problems.",
+          "Protect confidentiality until the candidate consents to their manager being looped in."
+        ]
+      },
+      {
+        "h": "Protect the external candidates too"
+      },
+      {
+        "p": "The people most often wronged by a mishandled internal process are the external applicants who never find out the game was rigged. They take time off work, prepare, interview well, and lose to a decision that predated their first call. You cannot always avoid an internal candidate winning, nor should you, but you can avoid wasting outsiders' effort on a contest that was never live."
+      },
+      {
+        "p": "If the internal candidate is a strong frontrunner, be honest with yourself about how deep to run the external pipeline before you have evaluated the internal one. It is often cleaner to assess the internal candidate first, against the full bar, and only open the floodgates externally if they do not clear it. That sequencing respects everyone's time and still gives you a real market option if the internal bet is wrong."
+      },
+      {
+        "h": "Write down why, especially for the no"
+      },
+      {
+        "p": "The internal rejection is the moment the whole thing is tested. This person keeps working here on Monday. They will talk to colleagues. If the decision looks arbitrary or political, the damage spreads well beyond one search. If it is clearly reasoned and specific, you can lose someone a role and still keep their trust."
+      },
+      {
+        "p": "So document the decision against the scorecard, the same way you would for any candidate, and give the internal person feedback that is concrete enough to act on. Not \"it wasn't the right fit,\" but the specific gaps and what closing them would look like. An internal no should come with a path, because unlike an external candidate, they are still yours to develop."
+      },
+      {
+        "ul": [
+          "Tie the outcome to named competencies on the scorecard, not to vibes.",
+          "Give specific, forward-looking feedback the person can actually use.",
+          "Have the conversation live, from someone senior, before it leaks secondhand."
+        ]
+      },
+      {
+        "h": "Where tooling helps, and where it doesn't"
+      },
+      {
+        "p": "A shared pipeline keeps everyone, internal and external, on the same board and scored against the same role, which is exactly what you want when favoritism is the risk. An AI screener can read every applicant against the role definition and rank them the same way regardless of whose name is on the resume, which quietly removes one source of bias: it does not know, or care, that the candidate sits two desks away."
+      },
+      {
+        "p": "What software cannot do is decide your intent, run the delicate conversation with a manager, or deliver an internal no with enough care that the person stays. Those are judgment and relationship, and they stay with you. Use the tools to keep the bar consistent and the record clean. Use your own attention for the parts that determine whether a good employee is still a good employee next week."
+      },
+      {
+        "p": "An internal candidate is not a complication to be managed away. It is a signal that people want to grow where they are, which is worth protecting. Run the search with one bar, honest sequencing, and a documented decision, and you can say yes or no to your own people without burning the trust that made them apply in the first place."
+      }
+    ]
+  },
+  {
     "slug": "how-to-screen-for-employment-gaps-without-penalizing-the-wrong-people",
     "title": "How to screen for employment gaps without penalizing the wrong people",
     "category": "ai-hiring",
