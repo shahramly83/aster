@@ -3,6 +3,116 @@
 // prepending each new article so the newest sits first. Seeded empty.
 export const GENERATED_POSTS = [
   {
+    "slug": "how-to-interview-for-how-someone-handles-being-wrong",
+    "title": "How to interview for how someone handles being wrong",
+    "category": "interviewing",
+    "excerpt": "Most interviews reward confidence. Few test what happens when a candidate is wrong, gets corrected, or has to change their mind. Here's how to find out.",
+    "author": {
+      "name": "Aster",
+      "role": "Content Studio"
+    },
+    "date": "2026-12-28",
+    "readMins": 6,
+    "tags": [
+      "interviewing",
+      "scorecards",
+      "coachability",
+      "structured-interviews"
+    ],
+    "body": [
+      {
+        "p": "Most interviews are built to reward certainty. The candidate who answers fast, speaks cleanly, and never backtracks tends to score well. But the job isn't a stage. Once someone is hired, the thing that separates good hires from frustrating ones is often how they behave when they're wrong: when a review comes back harsh, when a decision they pushed for doesn't pan out, when a teammate disagrees in a meeting."
+      },
+      {
+        "p": "You can't see any of that by asking \"are you coachable?\" Everyone says yes. What you need is a set of prompts and follow-ups that put the candidate in the uncomfortable spot of being wrong (safely, and on purpose) and let you watch what they do next. This piece is about how to build that into an interview without turning it into a trap."
+      },
+      {
+        "h": "Why this is worth a whole competency"
+      },
+      {
+        "p": "Being wrong well is a real skill, and it shows up constantly. Someone who handles it badly will defend a bad call long past the point it's obvious, hide mistakes until they're expensive, or treat feedback as an attack. Someone who handles it well updates quickly, says \"I got that wrong\" without drama, and gets more useful over time because they absorb what they learn."
+      },
+      {
+        "p": "The tricky part: the trait is almost invisible in a standard interview, because a standard interview never asks the candidate to be wrong. They narrate wins. They explain decisions that worked. You walk away impressed and none the wiser about the exact thing that will matter most on a hard week."
+      },
+      {
+        "quote": "Confidence is easy to see in an interview. What you actually want to measure is what someone does the moment that confidence turns out to be misplaced."
+      },
+      {
+        "h": "Three question types that surface it"
+      },
+      {
+        "p": "You're looking for real episodes, not hypotheticals. \"How would you handle feedback?\" invites a rehearsed answer. \"Tell me about a time you were wrong\" invites a real one, as long as you follow up properly. Three angles work well:"
+      },
+      {
+        "ul": [
+          "**A decision that didn't work out.** \"Tell me about a call you made that you'd make differently now. What made you change your mind?\" The weak version names something trivial or blames circumstances. The strong version names a real decision, owns their part, and can explain what new information actually moved them.",
+          "**Feedback that stung.** \"What's a piece of feedback that was hard to hear? What did you do with it?\" Listen for whether they can repeat the feedback accurately (people who dismissed it usually can't), and whether anything changed afterward.",
+          "**A disagreement they lost.** \"Tell me about a time you argued for something and the team went the other way. How did you handle it?\" This separates people who commit to a decision they disagreed with from people who quietly keep relitigating it."
+        ]
+      },
+      {
+        "h": "The follow-up is where the signal lives"
+      },
+      {
+        "p": "The first answer is almost never the useful part. Candidates arrive with a polished story about a mistake, usually one that ends in a flattering lesson. Your job is to push past the rehearsed version into the specifics, because the specifics are hard to fake."
+      },
+      {
+        "ul": [
+          "\"What exactly did you get wrong, in one sentence?\" Vague ownership (\"communication could have been better\") is a tell. Precise ownership is a good sign.",
+          "\"Who told you, and what did they say?\" Real feedback has a source and words attached. Invented feedback is fuzzy.",
+          "\"What would you do differently, concretely?\" You want a specific changed behavior, not \"I'd be more careful.\"",
+          "\"Did it change how you work now? Give me an example since then.\" A real lesson leaves a trail."
+        ]
+      },
+      {
+        "p": "A candidate who was genuinely wrong and grew from it can go three or four follow-ups deep without strain. A candidate performing humility runs out of detail fast and starts repeating the moral of the story."
+      },
+      {
+        "h": "Test it live, not just in stories"
+      },
+      {
+        "p": "Stories tell you about the past. If you want to see the behavior in real time, give the candidate something to be wrong about during the interview, gently. A few ways:"
+      },
+      {
+        "ul": [
+          "In a technical or case discussion, let them commit to an approach, then introduce a constraint that breaks it: \"Say the data is ten times bigger. Does your answer still hold?\" Watch whether they revise cleanly or dig in.",
+          "Offer a mild, reasoned pushback on something they said: \"I'd actually worry that slows the team down. Walk me through why it's worth it.\" You're not looking for them to cave. You're looking for whether they can engage with the objection instead of getting defensive or instantly folding.",
+          "Ask them to critique their own answer: \"Where's the weakest part of what you just proposed?\" People who are comfortable being wrong can find holes in their own work. People who aren't will insist there are none."
+        ]
+      },
+      {
+        "note": "Being wrong well is not the same as caving. The best candidates hold their ground when they have a reason and update fast when they don't. Score the reasoning, not whether they agreed with you.",
+        "label": "Worth remembering"
+      },
+      {
+        "h": "What good and bad actually look like"
+      },
+      {
+        "p": "Write these down before the interview so your panel grades the same thing. A simple split:"
+      },
+      {
+        "ul": [
+          "**Strong:** names a specific mistake without prompting, owns their part cleanly, can repeat feedback accurately, points to a concrete change, and under live pushback engages with the substance before deciding whether to revise.",
+          "**Mixed:** has a real story but keeps the lesson generic, or owns the mistake but shows no evidence anything changed, or folds instantly under any pushback.",
+          "**Weak:** can't produce a real example, blames other people or circumstances, gets defensive when questioned, or treats \"what would you do differently\" as a chance to say they'd do nothing differently."
+        ]
+      },
+      {
+        "p": "That last one, the candidate who insists they'd change nothing, is worth noticing. Occasionally it's warranted. More often it means they haven't reflected, or they can't admit error in front of someone they're trying to impress, which is exactly the situation they'll be in with a manager."
+      },
+      {
+        "h": "Keep it fair"
+      },
+      {
+        "p": "A few guardrails so this measures the trait and not nerves. First, ask everyone the same questions, so you're comparing like with like. Second, make clear you're asking for a real mistake, not a confession of their worst moment; the point is reflection, not punishment. Third, don't reward people who happen to be glib under pressure. A quieter candidate who takes a moment and gives a precise, honest answer is showing you more than a smooth one who deflects well."
+      },
+      {
+        "p": "And remember what the resume can't carry here. A screen, AI or human, can tell you whether someone has the experience and skills to do the work. It can't tell you how they'll take a hard code review or an unpopular decision. That's an interview question, and a specific one. Build it into the loop on purpose, give it its own line on the scorecard, and you'll stop being surprised six weeks in by something you could have seen in forty-five minutes."
+      }
+    ]
+  },
+  {
     "slug": "how-to-run-a-fair-process-when-an-internal-candidate-applies",
     "title": "How to run a fair process when an internal candidate applies",
     "category": "recruiting-ops",
