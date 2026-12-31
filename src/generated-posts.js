@@ -3,6 +3,113 @@
 // prepending each new article so the newest sits first. Seeded empty.
 export const GENERATED_POSTS = [
   {
+    "slug": "how-to-screen-freelance-and-contract-resumes-without-punishing-the-pat",
+    "title": "How to screen freelance and contract resumes without punishing the patchwork",
+    "category": "ai-hiring",
+    "excerpt": "Freelance resumes break the patterns most screeners reward. Here's how to read a contractor's track record, and how to set up your AI so it doesn't flag a working career as job-hopping.",
+    "author": {
+      "name": "Aster",
+      "role": "Content Studio"
+    },
+    "date": "2026-12-31",
+    "readMins": 6,
+    "tags": [
+      "ai-screening",
+      "freelancers",
+      "contractors",
+      "resume-screening",
+      "bias"
+    ],
+    "body": [
+      {
+        "p": "A freelancer's resume looks nothing like a staff hire's. Instead of three jobs over eight years, you get fourteen engagements, some lasting six weeks, some running two years, several overlapping, with gaps in between that aren't gaps at all. To a screener tuned on traditional tenure, that reads like instability. To anyone who's actually run a freelance business, it reads like a full calendar."
+      },
+      {
+        "p": "If you hire contractors, or you're open to a career freelancer going permanent, you need a screening approach that doesn't quietly downrank the exact pattern that defines good freelance work. Here's how to read these resumes, and how to keep your AI from throwing them out for the wrong reasons."
+      },
+      {
+        "h": "Why standard screening gets freelancers wrong"
+      },
+      {
+        "p": "Most screening logic, human and machine, carries a few assumptions baked in from salaried hiring: longer tenure is better, overlapping dates are a red flag, and gaps mean unemployment. All three are **false for freelancers**, and all three are easy for an AI screener to apply unless you tell it not to."
+      },
+      {
+        "ul": [
+          "**Short engagements are the product, not a warning.** A contractor who ships a three-month project and moves on did exactly what they were hired to do. Penalizing that penalizes success.",
+          "**Overlapping dates are normal.** Freelancers serve multiple clients at once. Two or three concurrent engagements isn't a resume error, it's a busy quarter.",
+          "**Gaps are the business cycle.** A six-week gap between contracts is the time between deals, or a deliberate break, not a hole in the story.",
+          "**Titles are self-assigned.** 'Founder,' 'Principal Consultant,' and 'Freelance Designer' can all describe one person working alone. The label tells you little about scope."
+        ]
+      },
+      {
+        "p": "None of this means every freelance resume is strong. It means the usual filters measure the wrong things. You have to replace tenure and continuity with signals that actually predict whether this person can do your work."
+      },
+      {
+        "h": "What to read instead"
+      },
+      {
+        "p": "Strip away the dates and the structure, and a freelance resume still has plenty of signal if you know where to look."
+      },
+      {
+        "ul": [
+          "**Repeat clients and extensions.** A contract that got renewed, or a client who came back for a second project, is the freelance version of a promotion. It's the clearest sign the work was good.",
+          "**Scope and ownership.** Did they own a deliverable end to end, or plug into someone else's plan? Freelancers often carry more responsibility than their title suggests, because there's no team to absorb the gaps.",
+          "**Consistency of craft, not of employer.** Look for a through-line in the type of work: the same discipline sharpened across different contexts. That's more telling than staying at one company.",
+          "**Outcomes with specifics.** 'Rebuilt checkout, cut drop-off from 40% to 22%' survives the move from one client to the next. Vague duties don't.",
+          "**References who are clients.** A freelancer's best references are the people who paid them and would again."
+        ]
+      },
+      {
+        "quote": "For a freelancer, a renewed contract is the promotion. That's the signal to rank on, not how long a single engagement lasted."
+      },
+      {
+        "h": "Telling a working career from a stalled one"
+      },
+      {
+        "p": "The real question under all of this: is this a person running a deliberate freelance practice, or someone between permanent jobs who's labeling the quiet months as consulting? Both exist, and both will appear in your pile. The difference shows up in the details, not the structure."
+      },
+      {
+        "p": "Signs of a genuine practice: named clients and projects, outcomes tied to each one, repeat business, and a coherent story about why they freelance. Signs to probe further: a string of vague 'consulting' entries with no client names, no deliverables, and no sense of what was actually done. The second isn't automatically a no, some people do freelance through a downturn, but it's a conversation for the screening call, not a reason to rank them high or low on the resume alone."
+      },
+      {
+        "note": "The pattern you're scoring is 'did good work, repeatedly, for people who came back,' not 'stayed somewhere for a long time.' Those are different questions, and only one of them fits a freelancer.",
+        "label": "Worth remembering"
+      },
+      {
+        "h": "How to set up your AI screener for this"
+      },
+      {
+        "p": "An AI screener ranks against the signals you give it. If your role definition rewards tenure and continuity, it will quietly push freelancers down, no matter how good their work is. A few adjustments fix most of it."
+      },
+      {
+        "ul": [
+          "**Define the role by skills and deliverables, not years in seat.** 'Can ship a production React app solo' ranks freelancers fairly. 'Minimum 3 years in one role' does not.",
+          "**Tell it that short, overlapping, or gapped engagements are expected for this search.** Many screeners let you set context or exclude tenure-based penalties. Use it when the role is contract or freelance-friendly.",
+          "**Weight evidence of outcomes and repeat clients.** If your tool extracts achievements and summaries, lean on those over the employment-history structure.",
+          "**Read the screener's reasons, not just the score.** If a strong freelancer scores low and the reason is 'short tenure' or 'frequent job changes,' that's the model applying salaried logic. Override it and note why."
+        ]
+      },
+      {
+        "p": "The goal isn't to make your AI love every freelancer. It's to make sure a low score means 'the work doesn't match the role,' not 'this person doesn't look like a salaried employee.'"
+      },
+      {
+        "h": "If you're hiring a freelancer to go permanent"
+      },
+      {
+        "p": "When a career freelancer is interviewing for a full-time role, one extra question matters: do they want this, or do they want a bridge? Freelancing and salaried work ask for different things. Someone who's run their own practice for years is used to picking projects, setting their own rhythm, and answering to clients instead of a manager. That can translate beautifully, or it can chafe within six months."
+      },
+      {
+        "p": "You can't screen for that on a resume, and your AI can't either. It's a direct conversation: ask what's drawing them to a permanent seat now, and listen for a real reason rather than a tired one. A freelancer who wants the stability of one deep problem and a team around it is a great hire. One who's just out of contracts will tell you, if you ask plainly."
+      },
+      {
+        "h": "The short version"
+      },
+      {
+        "p": "Freelance resumes fail the default filters because the default filters measure the wrong thing. Replace tenure with repeat clients, continuity with consistent craft, and employer loyalty with evidence of good work done again and again. Set your AI screener to rank on skills and outcomes, read its reasons when a strong contractor scores low, and save the real judgment call, practice versus pause, for the conversation. Do that, and you stop throwing out some of the most capable people in your pile for the crime of having a full calendar."
+      }
+    ]
+  },
+  {
     "slug": "how-to-interview-for-how-someone-handles-being-wrong",
     "title": "How to interview for how someone handles being wrong",
     "category": "interviewing",
